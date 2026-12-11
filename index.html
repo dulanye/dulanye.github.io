@@ -49,10 +49,10 @@
             justify-content: space-between;
             overflow: hidden;
             isolation: isolate;
-            padding: 34px 6.2vw 30px;
+            padding: 26px 6.2vw 24px;
         }
 
-        /* 海景照片与蓝黑色调 */
+        /* 海景照片上的蓝黑色调 */
         .home::before {
             position: absolute;
             z-index: -2;
@@ -107,31 +107,50 @@
 
         .topbar {
             display: flex;
-            align-items: center;
+            align-items: flex-start;
             justify-content: space-between;
         }
 
-        .brand {
-            display: inline-flex;
+        /* 小型航海日志日期卡 */
+        .date-card {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            min-width: 112px;
+            padding: 2px 0 2px 12px;
+            border-left: 1px solid var(--blue);
+        }
+
+        .date-caption {
+            color: var(--muted);
+            font-size: 9px;
+            letter-spacing: 2px;
+        }
+
+        .date-main {
+            display: flex;
             align-items: center;
-            gap: 12px;
-            text-decoration: none;
+            gap: 9px;
         }
 
-        .brand-mark {
-            width: 8px;
-            height: 8px;
-            border: 1px solid var(--blue);
-            border-radius: 50%;
-            box-shadow: 0 0 12px rgba(167, 197, 210, 0.8);
+        .date-day {
+            color: var(--white);
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 25px;
+            line-height: 1;
         }
 
-        .brand-name {
-            font-size: 13px;
-            letter-spacing: 4px;
+        .date-details {
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+            color: var(--muted);
+            font-size: 9px;
+            letter-spacing: 1px;
         }
 
         .top-note {
+            padding-top: 5px;
             color: var(--muted);
             font-size: 10px;
             letter-spacing: 3px;
@@ -172,7 +191,7 @@
             font-family: Georgia, "Times New Roman", serif;
             font-size: clamp(12px, 1.4vw, 15px);
             font-style: italic;
-            letter-spacing: 0.16em;
+            letter-spacing: 0.12em;
         }
 
         .bottom {
@@ -325,7 +344,7 @@
         @media (max-width: 700px) {
             .home {
                 min-height: 100svh;
-                padding: 24px 24px 22px;
+                padding: 22px 24px 20px;
             }
 
             .top-note {
@@ -334,7 +353,7 @@
             }
 
             .hero-copy {
-                padding: 80px 0 60px;
+                padding: 70px 0 55px;
             }
 
             h1 {
@@ -389,7 +408,6 @@
             *,
             *::before,
             *::after {
-                scroll-behavior: auto !important;
                 animation-duration: 0.01ms !important;
                 animation-iteration-count: 1 !important;
                 transition-duration: 0.01ms !important;
@@ -404,10 +422,16 @@
         <img class="hero-photo" src="sea.jpg" alt="夜色中的海">
 
         <header class="topbar">
-            <a class="brand" href="index.html" aria-label="蓝夜渡舟首页">
-                <span class="brand-mark"></span>
-                <span class="brand-name">蓝夜渡舟</span>
-            </a>
+            <div class="date-card" aria-label="航海日志日期">
+                <div class="date-caption">航海日志</div>
+                <div class="date-main">
+                    <span class="date-day" id="date-day">--</span>
+                    <span class="date-details">
+                        <span id="date-month">--月</span>
+                        <span id="date-weekday">星期--</span>
+                    </span>
+                </div>
+            </div>
 
             <div class="top-note">PERSONAL JOURNAL · 夜航手记</div>
         </header>
@@ -415,7 +439,7 @@
         <section class="hero-copy">
             <div class="eyebrow">BLUE HOUR · 航行中</div>
             <h1>蓝夜渡舟</h1>
-            <p class="subtitle">A small vessel through the blue hour.</p>
+            <p class="subtitle">A small vessel, finding its way.</p>
         </section>
 
         <footer class="bottom">
@@ -440,7 +464,7 @@
                 <a class="route" href="blade.html">
                     <span class="route-number">03</span>
                     <span class="route-title">刀尖突围</span>
-                    <span class="route-description">Notes from the edge</span>
+                    <span class="route-description">Notes from the Edge</span>
                 </a>
             </nav>
 
@@ -451,11 +475,25 @@
                     <path d="M0 9 C15 1, 30 1, 45 9 S75 17, 90 9 S120 1, 135 9 S165 17, 180 9"></path>
                 </svg>
 
-                <span>EST. UNDER THE BLUE</span>
+                <span>EST. BETWEEN TIDES</span>
             </div>
         </footer>
 
     </main>
+
+    <script>
+        const today = new Date();
+        const weekdays = ["星期日", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六"];
+
+        document.getElementById("date-day").textContent =
+            String(today.getDate()).padStart(2, "0");
+
+        document.getElementById("date-month").textContent =
+            `${today.getMonth() + 1}月`;
+
+        document.getElementById("date-weekday").textContent =
+            weekdays[today.getDay()];
+    </script>
 </body>
 
 </html>
