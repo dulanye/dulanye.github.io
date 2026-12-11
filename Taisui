@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>好日子｜太岁 · 牡蛎之外</title>
+
+    <style>
+        body {
+            margin: 0;
+            background: #f5f3ef;
+            color: #222;
+            font-family:
+                -apple-system,
+                BlinkMacSystemFont,
+                "PingFang SC",
+                "Microsoft YaHei",
+                sans-serif;
+        }
+
+        .page {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 90px 30px 120px;
+        }
+
+        .back {
+            display: inline-block;
+            margin-bottom: 80px;
+            color: #888;
+            text-decoration: none;
+            font-size: 13px;
+            letter-spacing: 2px;
+        }
+
+        .back:hover {
+            color: #222;
+        }
+
+        .category {
+            margin-bottom: 18px;
+            color: #999;
+            font-size: 12px;
+            letter-spacing: 3px;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 36px;
+            font-weight: 400;
+            line-height: 1.5;
+            letter-spacing: 3px;
+        }
+
+        .article-body {
+            margin-top: 60px;
+            color: #444;
+            font-size: 16px;
+            line-height: 2.1;
+        }
+
+        .article-body p {
+            margin: 0 0 26px;
+        }
+
+        .postscript {
+            margin-top: 60px;
+            padding-top: 28px;
+            border-top: 1px solid #ddd;
+            color: #777;
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        .postscript-label {
+            margin-bottom: 12px;
+            color: #999;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        @media (max-width: 600px) {
+            .page {
+                padding: 60px 24px 90px;
+            }
+
+            h1 {
+                font-size: 29px;
+            }
+
+            .article-body {
+                margin-top: 44px;
+                font-size: 15px;
+                line-height: 2;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="page">
+
+        <a class="back" href="牡蛎之外.html">
+            ← 牡蛎之外
+        </a>
+
+        <div class="category">好日子</div>
+
+        <h1>太岁</h1>
+
+        <article class="article-body">
+            <p>上古曾以岁星（木星）纪年。古人把周天分为十二个星次：星纪、玄枵（xiāo）、娵訾（jū zī）、降娄、大梁、实沈、鹑首、鹑火、鹑尾、寿星、大火、析木。这些是古代的天区划分，不是现代意义上的十二星座。古人近似地认为岁星每年经过一个星次。在古代历法体系中，十二星次也与二十四节气相配，每个星次大致对应一个“节”和一个“中气”，二者可用于记录年份和季节变化。</p>
+
+            <p>《逸周书·武顺解》中有“天道尚左，日月西移；地道尚右，水道东流”之说，反映了古人对天行和地行方向的观念。在岁星纪年体系中，岁星所经十二星次的次序与地支所标十二辰的次序相反。为了方便按地支次序纪年，古人设想了一个与岁星运行方向相反的太岁，好让它按地支的次序每年移动一位。</p>
+
+            <p>木星绕太阳一周约需11.86个地球年。由于实际周期不到十二年，木星相对于“十二年一周”的理想推算位置会逐渐领先，最后约每八十六年多出一个星次，这种现象称为超辰。后来，干支纪年逐渐成为固定循环的纪年方式，不再依赖木星的实际位置。因此，早期的太岁可以理解为配合岁星纪年的虚拟运行标记，此后，太岁观念又逐渐发展出岁时和方位上的神煞含义，并与岁建、岁破等择日观念相关联。</p>
+
+            <p>在方位观念中，太岁所在方位称为“直符”，与其相冲的方位称为“岁破”，传统择日中通常将这两个方位视为需要避让的方位。</p>
+
+            <p>古人相信动土可能会惊动宅土之神，建屋后需要举行“解土”仪式。土公、青龙、白虎等宅土神灵信仰有其各自的发展脉络，后来，太岁也被纳入宅土神煞体系，并与这些信仰交织。魏晋南北朝时期，部分道教文献已将太岁列入建屋、动土时需要禳解的一组宅土神煞，文献中亦见设有岁神十二的祭祀记录。宋代，太岁被纳入太乙宫的配祀体系，道法中也出现专门的太岁殷郊术法。南宋部分道教文献把太岁列为住宅岁德尊神，地位甚至高于原有的青龙宅神。</p>
+
+            <p>明代设置太岁坛，将太岁与风、云、雷、雨等神合坛祭祀。《明史》所记的国家祭祀，主要是以太岁为岁时、月份相关的星斗之神，祈求风调雨顺，并不是分别供奉六十位太岁星君。</p>
+
+            <p>元明清时期，六十甲子元辰信仰与六十太岁神逐渐交织。清代国家祭祀记录中，通常是按当年干支设一块太岁牌位，但并没有完整的六十位太岁神名谱。目前较早且可信的六十位太岁神名谱，见于清代柳守元所撰《太上灵华至德岁君解厄延生法忏》。这套信仰将六十太岁解释为轮流值年的神祇，并以殷郊为统率者。六十太岁神轮值的观念与六十甲子元辰神有关，随着两种信仰长期交织，六十太岁也逐渐承接了本命守护神的职能。</p>
+
+            <p>由此可见，太岁观念经历了从岁时与方位标记，到神煞和宅土神，再到国家祭祀中的星神，并在与本命元辰信仰交织后，逐渐发展为人格化值年神祇的过程。</p>
+
+            <p>近现代的拜太岁，既保留了较早的方位禁忌和冲犯观念，也吸纳了按出生年干支祭拜本命元辰的做法。今天常见的六十位太岁轮值，以及每个人有本命太岁的说法，是不同传统长期融合后形成的信仰形态。</p>
+
+            <p>以2027年丁未年为例，民俗中未对应羊，丑对应牛，于是称属羊者“值太岁”，属牛者“冲太岁”。如今常见的每年有几种生肖犯太岁的说法，是将当年地支与个人出生年地支中的刑、冲、破、害关系，用于民俗择吉和安太岁实践后形成的分类。</p>
+
+            <p>至于为什么选这些人物做太岁神，又以什么标准将其分别对应到六十组干支中，目前还没有明确的说法。</p>
+        </article>
+
+        <footer class="postscript">
+            <div class="postscript-label">后记</div>
+            <p>最近在读择日相关的书籍，对一些常见名词的演变过程，为什么会用这些标准判断吉凶，以及择吉究竟是理性还是虚妄，产生了好奇。于是边查边写，也当是给自己做读书笔记理一理思路了。</p>
+        </footer>
+
+    </main>
+</body>
+
+</html>
