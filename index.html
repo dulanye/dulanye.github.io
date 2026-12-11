@@ -2,16 +2,12 @@
 <html lang="zh-CN">
 
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>蓝夜渡舟</title>
 
     <style>
-
         * {
             box-sizing: border-box;
         }
@@ -20,10 +16,8 @@
         body {
             margin: 0;
             padding: 0;
-
             background: #000;
             color: white;
-
             font-family:
                 -apple-system,
                 BlinkMacSystemFont,
@@ -32,359 +26,272 @@
                 sans-serif;
         }
 
-
-        /* =================================================
-           电脑端首页
-           ================================================= */
-
+        /* 电脑端首页 */
         .desktop-home {
-
             width: 100%;
             max-width: 1400px;
-
             margin: 0 auto;
-
             position: relative;
+            overflow: hidden;
         }
-
 
         .desktop-home img {
-
             width: 100%;
             height: auto;
-
             display: block;
+            animation: photo-in 1.4s ease both;
         }
-
 
         /* 蓝夜渡舟 */
-
         .desktop-title {
-
             position: absolute;
-
             top: 18%;
             left: 50%;
-
-            transform:
-                translate(-50%, -50%);
-
+            transform: translate(-50%, -50%);
             color: white;
-
             font-size: 42px;
             font-weight: 400;
-
             letter-spacing: 10px;
-
             white-space: nowrap;
-
             z-index: 10;
+            animation: title-in 1s ease both;
+            animation-delay: 0.25s;
         }
 
-
-        /* 三个栏目 */
-
+        /* 电脑端三个栏目 */
         .desktop-menu {
-
             position: absolute;
-
             bottom: 12%;
             left: 50%;
-
-            transform:
-                translateX(-50%);
-
+            transform: translateX(-50%);
             display: flex;
-
             align-items: center;
             justify-content: center;
-
             gap: 40px;
-
             font-size: 14px;
-
             letter-spacing: 4px;
-
             white-space: nowrap;
-
             z-index: 10;
         }
 
-
         .desktop-menu a {
-
-            color: white;
-
-            text-decoration: none;
-
             display: block;
-
             padding: 10px 15px;
-
-            transition:
-                opacity 0.3s ease;
+            color: white;
+            text-decoration: none;
+            animation: menu-in 0.7s ease both;
+            transition: opacity 0.3s ease, transform 0.3s ease;
         }
 
+        .desktop-menu a:nth-child(1) {
+            animation-delay: 0.5s;
+        }
+
+        .desktop-menu a:nth-child(2) {
+            animation-delay: 0.7s;
+        }
+
+        .desktop-menu a:nth-child(3) {
+            animation-delay: 0.9s;
+        }
 
         .desktop-menu a:hover {
-
-            opacity: 0.55;
+            opacity: 0.65;
+            transform: translateY(-3px);
         }
 
-
-        /* =================================================
-           手机端默认隐藏
-           ================================================= */
-
+        /* 手机端默认隐藏 */
         .mobile-home {
-
             display: none;
         }
 
-
-        /* =================================================
-           手机端
-           ================================================= */
-
+        /* 手机端 */
         @media (max-width: 600px) {
-
-
             /* 隐藏电脑端 */
-
             .desktop-home {
-
                 display: none;
             }
 
-
             /* 显示手机端 */
-
             .mobile-home {
-
                 display: block;
-
                 width: 100%;
             }
 
-
-            /* ---------------------------------------------
-               顶部黑色区域
-               --------------------------------------------- */
-
+            /* 顶部黑色区域 */
             .mobile-title {
-
                 height: 180px;
-
                 display: flex;
-
                 align-items: center;
                 justify-content: center;
-
                 background: #000;
             }
-
 
             .mobile-title h1 {
-
                 margin: 0;
-
                 color: white;
-
                 font-size: 28px;
-
                 font-weight: 400;
-
                 letter-spacing: 6px;
+                animation: title-in 1s ease both;
+                animation-delay: 0.25s;
             }
 
-
-            /* ---------------------------------------------
-               海边照片
-               --------------------------------------------- */
-
+            /* 海边照片 */
             .mobile-photo {
-
                 width: 100%;
-
+                overflow: hidden;
                 background: #000;
             }
-
 
             .mobile-photo img {
-
                 width: 100%;
-
                 height: auto;
-
                 display: block;
+                animation: photo-in 1.4s ease both;
             }
 
-
-            /* ---------------------------------------------
-               三个栏目
-               --------------------------------------------- */
-
+            /* 手机端三个栏目 */
             .mobile-menu {
-
                 min-height: 220px;
-
                 display: flex;
-
                 align-items: center;
                 justify-content: center;
-
                 gap: 15px;
-
-                background: #000;
-
                 flex-wrap: wrap;
+                background: #000;
             }
-
 
             .mobile-menu a {
-
-                color: white;
-
-                text-decoration: none;
-
-                font-size: 13px;
-
-                letter-spacing: 3px;
-
                 padding: 15px 8px;
-
-                transition:
-                    opacity 0.3s ease;
+                color: white;
+                text-decoration: none;
+                font-size: 13px;
+                letter-spacing: 3px;
+                animation: menu-in 0.7s ease both;
+                transition: opacity 0.3s ease, transform 0.3s ease;
             }
 
+            .mobile-menu a:nth-child(1) {
+                animation-delay: 0.5s;
+            }
+
+            .mobile-menu a:nth-child(2) {
+                animation-delay: 0.7s;
+            }
+
+            .mobile-menu a:nth-child(3) {
+                animation-delay: 0.9s;
+            }
 
             .mobile-menu a:hover {
-
-                opacity: 0.55;
+                opacity: 0.65;
+                transform: translateY(-3px);
             }
 
-
-            /* ---------------------------------------------
-               页面底部
-               --------------------------------------------- */
-
+            /* 页面底部 */
             .mobile-bottom {
-
                 min-height: 300px;
-
                 background: #000;
             }
-
         }
 
+        /* 照片淡入并轻微缩放 */
+        @keyframes photo-in {
+            from {
+                opacity: 0;
+                transform: scale(1.04);
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        /* 标题淡入 */
+        @keyframes title-in {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* 栏目依次淡入并轻轻上移 */
+        @keyframes menu-in {
+            from {
+                opacity: 0;
+                transform: translateY(8px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* 尊重访客的减少动态效果设置 */
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                animation-duration: 0.01ms !important;
+                animation-delay: 0ms !important;
+                transition-duration: 0.01ms !important;
+            }
+        }
     </style>
-
 </head>
-
 
 <body>
 
-
-    <!-- =================================================
-         电脑端
-         ================================================= -->
-
+    <!-- 电脑端 -->
     <div class="desktop-home">
 
-
         <!-- 海边胶片照片 -->
-
-        <img src="sea.jpg"
-             alt="海边胶片照片">
-
+        <img src="sea.jpg" alt="海边胶片照片">
 
         <!-- 网站名称 -->
-
         <div class="desktop-title">
-
             蓝夜渡舟
-
         </div>
 
-
         <!-- 三个栏目 -->
-
         <nav class="desktop-menu">
-
-            <a href="travel.html">
-                荒原漫游
-            </a>
-
-            <a href="oyster.html">
-                牡蛎之外
-            </a>
-
-            <a href="blade.html">
-                刀尖突围
-            </a>
-
+            <a href="travel.html">荒原漫游</a>
+            <a href="oyster.html">牡蛎之外</a>
+            <a href="blade.html">刀尖突围</a>
         </nav>
-
 
     </div>
 
-
-
-    <!-- =================================================
-         手机端
-         ================================================= -->
-
+    <!-- 手机端 -->
     <div class="mobile-home">
 
-
         <!-- 顶部 -->
-
         <section class="mobile-title">
-
-            <h1>
-                蓝夜渡舟
-            </h1>
-
+            <h1>蓝夜渡舟</h1>
         </section>
-
 
         <!-- 完整照片 -->
-
         <section class="mobile-photo">
-
-            <img src="sea.jpg"
-                 alt="海边胶片照片">
-
+            <img src="sea.jpg" alt="海边胶片照片">
         </section>
-
 
         <!-- 三个栏目 -->
-
         <nav class="mobile-menu">
-
-            <a href="travel.html">
-                荒原漫游
-            </a>
-
-            <a href="oyster.html">
-                牡蛎之外
-            </a>
-
-            <a href="blade.html">
-                刀尖突围
-            </a>
-
+            <a href="travel.html">荒原漫游</a>
+            <a href="oyster.html">牡蛎之外</a>
+            <a href="blade.html">刀尖突围</a>
         </nav>
 
-
         <!-- 底部留白 -->
-
-        <section class="mobile-bottom">
-        </section>
-
+        <section class="mobile-bottom"></section>
 
     </div>
-
 
 </body>
 
